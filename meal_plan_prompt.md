@@ -1,7 +1,5 @@
 # Reusable Prompt: 7-Day Vegetarian South Indian Meal Plan
 
-Copy the prompt below into an AI chat tool. Before each run, edit only the `FOR` block at the top.
-
 ---
 
 ## FOR — editable details
